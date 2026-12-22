@@ -23,21 +23,26 @@ data/
 
 ## Setup
 
-Python 3.10 or newer and an NVIDIA GPU with CUDA. The dependencies are listed in `requirements.txt` in the repository root:
+Python 3.11 and an NVIDIA GPU with CUDA 12.8. The versions below are the ones used for the paper; they are also pinned in `requirements.txt` in the repository root.
 
 | Package | Version |
 |---|---|
-| torch | ≥ 2.1 (install first, with the CUDA build that matches your GPU) |
-| torchvision | ≥ 0.16 |
-| timm | ≥ 1.0 |
-| numpy, pandas, scipy, scikit-learn | any recent |
-| matplotlib, pillow, tqdm | any recent |
-| python-docx | any recent (tables notebook only) |
-| jupyter | any recent |
+| torch | 2.11.0 (CUDA 12.8 build; install first) |
+| torchvision | 0.26.0 |
+| timm | 1.0.28 |
+| numpy | 2.0.1 |
+| pandas | 3.0.5 |
+| scipy | 1.17.1 |
+| scikit-learn | 1.9.0 |
+| matplotlib | 3.11.1 |
+| pillow | 11.1.0 |
+| tqdm | 4.70.0 |
+| python-docx | 1.2.0 (tables notebook only) |
+| notebook | 7.5.7 |
 | conch | from https://github.com/Mahmoodlab/CONCH (`CONCH_Features.ipynb` only) |
 
 ```
-pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
+pip install torch==2.11.0 torchvision==0.26.0 --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
 jupyter notebook
 ```
