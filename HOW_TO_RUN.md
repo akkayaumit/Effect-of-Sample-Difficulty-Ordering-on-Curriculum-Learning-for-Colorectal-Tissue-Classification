@@ -23,6 +23,19 @@ data/
 
 ## Setup
 
+Python 3.10 or newer and an NVIDIA GPU with CUDA. The dependencies are listed in `requirements.txt` in the repository root:
+
+| Package | Version |
+|---|---|
+| torch | ≥ 2.1 (install first, with the CUDA build that matches your GPU) |
+| torchvision | ≥ 0.16 |
+| timm | ≥ 1.0 |
+| numpy, pandas, scipy, scikit-learn | any recent |
+| matplotlib, pillow, tqdm | any recent |
+| python-docx | any recent (tables notebook only) |
+| jupyter | any recent |
+| conch | from https://github.com/Mahmoodlab/CONCH (`CONCH_Features.ipynb` only) |
+
 ```
 pip install torch torchvision --index-url https://download.pytorch.org/whl/cu128
 pip install -r requirements.txt
